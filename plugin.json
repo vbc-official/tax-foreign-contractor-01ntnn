@@ -1,0 +1,17 @@
+{
+  "name": "tax-foreign-contractor-01ntnn",
+  "displayName": "Tính và kê khai Thuế Nhà thầu nước ngoài 01/NTNN (Ads, Cloud, SaaS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-foreign-contractor-01ntnn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tính và kê khai Thuế Nhà thầu nước ngoài 01/NTNN (Ads, Cloud, SaaS) - Xác định nghĩa vụ, tính toán chính xác thuế GTGT và thuế TNDN | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-foreign-contractor-01ntnn cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-foreign-contractor-01ntnn"
+  ]
+}
